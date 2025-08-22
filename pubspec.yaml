@@ -1,0 +1,56 @@
+name: softair_assignment
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.1
+  curved_navigation_bar: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  # assets:
+  #   - images/a_dot_burr.jpeg
+  #   - images/a_dot_ham.jpeg
+
+  fonts:
+    - family: Fustat-Bold
+      fonts:
+        - asset: assets/fonts/Fustat-Bold.ttf
+    - family: Fustat-ExtraBold
+      fonts:
+        - asset: assets/fonts/Fustat-ExtraBold.ttf
+    - family: Fustat-ExtraLight
+      fonts:
+        - asset: assets/fonts/Fustat-ExtraLight.ttf
+    - family: Fustat-Light
+      fonts:
+        - asset: assets/fonts/Fustat-Light.ttf
+    - family: Fustat-Medium
+      fonts:
+        - asset: assets/fonts/Fustat-Medium.ttf
+    - family: Fustat-Regular
+      fonts:
+        - asset: assets/fonts/Fustat-Regular.ttf
+    - family: Fustat-SemiBold
+      fonts:
+        - asset: assets/fonts/Fustat-SemiBold.ttf                        
+    
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
