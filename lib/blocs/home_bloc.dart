@@ -33,19 +33,6 @@ class HomeBloc extends Bloc<HomeEvent, HomeState> {
     medicineList.add(MedicineModel(medicineName: "Amoxicillin", count: 1));
     medicineList.add(MedicineModel(medicineName: "Cetirizine", count: 1));
     medicineList.add(MedicineModel(medicineName: "Metformin", count: 1));
-    medicineList.add(MedicineModel(medicineName: "Metformin", count: 1));
-    medicineList.add(MedicineModel(medicineName: "Metformin", count: 1));
-    medicineList.add(MedicineModel(medicineName: "Metformin", count: 1));
-    medicineList.add(MedicineModel(medicineName: "Metformin", count: 1));
-    medicineList.add(MedicineModel(medicineName: "Metformin", count: 1));
-    medicineList.add(MedicineModel(medicineName: "Metformin", count: 1));
-    medicineList.add(MedicineModel(medicineName: "Metformin", count: 1));
-    medicineList.add(MedicineModel(medicineName: "Metformin", count: 1));
-    medicineList.add(MedicineModel(medicineName: "Metformin", count: 1));
-    medicineList.add(MedicineModel(medicineName: "Metformin", count: 1));
-    medicineList.add(MedicineModel(medicineName: "Metformin", count: 1));
-    medicineList.add(MedicineModel(medicineName: "Metformin", count: 1));
-    medicineList.add(MedicineModel(medicineName: "Metformin", count: 1));
     emit(UpdateUIState());
   }
 

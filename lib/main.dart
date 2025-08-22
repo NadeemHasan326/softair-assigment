@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:softair_assignment/screens/home_screen.dart';
 import 'package:softair_assignment/screens/main_view_screen.dart';
 
 void main() {

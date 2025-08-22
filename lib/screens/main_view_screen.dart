@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:softair_assignment/constants/color_constant.dart';
-import 'package:softair_assignment/models/footer_model.dart';
 import 'package:softair_assignment/screens/discount_screen.dart';
 import 'package:softair_assignment/screens/home_screen.dart';
 import 'package:softair_assignment/screens/order_screen.dart';
